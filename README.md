@@ -1,5 +1,5 @@
 # Ex06 BMI Calculator
-## Date: 08-04-2026
+## Date: 08-12-2026
 ## Name : KUKKADAPU CHARAN TEJ
 ## Reg No : 212224040167
 
@@ -864,7 +864,9 @@ body {
 ```
 
 ## OUTPUT
-The BMI Calculator renders a minimalistic, responsive multi-route React application with Home (`/`), input validation form (`/bmi`) supporting `cm` and `m` height units, and Result view (`/result`) displaying the BMI score, health status category (`Underweight`, `Normal`, `Overweight`, `Obese`), scale indicator, and a footer displaying `KUKKADAPU CHARAN TEJ | 212224040167`.
+
+<img width="1600" height="950" alt="image" src="https://github.com/user-attachments/assets/9ec78393-45af-43d1-87ad-51ae369d01fd" />
+
 
 ## RESULT
 The BMI Calculator successfully takes user input for height and weight, performs the BMI calculation using React state, routing, and event handling, and displays the BMI value along with the corresponding health category.
